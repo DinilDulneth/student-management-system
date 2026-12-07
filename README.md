@@ -204,7 +204,7 @@ npm run typecheck
 npm run build
 ```
 
-The API unit tests cover password hashing, JWT access/refresh token behavior, token hashing and request validation.
+The API integration tests run against a seeded PostgreSQL database and cover health checks, invalid login, protected admin routes, student RBAC denial, pagination, CSV export, refresh-token rotation and logout revocation. Set `DATABASE_URL` to a seeded database before running `npm test`; the CI workflow starts PostgreSQL and runs migrations and seeding automatically.
 
 ## Project structure
 
